@@ -1,0 +1,246 @@
+{
+  "name": "Cannelle Pâtisserie",
+  "name_ar": "حلويات كانيل",
+  "sells": "French pastry, cakes, chocolates and ice cream",
+  "sells_ar": "حلويات فرنسية وقوالب وشوكولا وبوظة",
+  "look": "soft",
+  "colors": {
+    "main": "#722226",
+    "background": "#fdf8f5"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Pastry and chocolate since 1992",
+  "tagline_ar": "حلويات وشوكولا منذ ١٩٩٢",
+  "about": "Cannelle is a pâtissier, chocolatier, ice cream maker and baker, working since 1992 and a member of the Relais Desserts association.",
+  "about_ar": "كانيل محل حلويات وشوكولا وبوظة ومخبوزات منذ ١٩٩٢، وهو عضو في جمعية Relais Desserts.",
+  "city": "Beirut",
+  "city_ar": "بيروت",
+  "instagram": "cannelle.beirut",
+  "map": "https://goo.gl/maps/AT4qLm5wMcDzC3pm7",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "new-year-cake",
+      "name": "New Year 2027 cake",
+      "name_ar": "قالب رأس السنة ٢٠٢٧",
+      "type": "Cakes",
+      "type_ar": "قوالب حلوى",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "Chestnut with blackcurrant, or chocolate sabayon with crème brûlée.",
+      "text_ar": "كستناء مع الكشمش الأسود، أو سابايون الشوكولا مع كريم بروليه.",
+      "photos": [
+        "photos/new-year-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/DhfXKxDhsiH/",
+      "posted": "2026-12-28"
+    },
+    {
+      "id": "midnight-chocolate-tart",
+      "name": "Midnight chocolate tart",
+      "name_ar": "تارت الشوكولا بساعة منتصف الليل",
+      "type": "Tarts",
+      "type_ar": "تارت",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A chocolate tart crowned with filled choux set out like a clock.",
+      "text_ar": "تارت شوكولا يعلوه شو محشو مرتّب على شكل ساعة.",
+      "photos": [
+        "photos/midnight-chocolate-tart-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/DhccaxkhijA/",
+      "posted": "2026-12-27"
+    },
+    {
+      "id": "mont-blanc",
+      "name": "Mont Blanc",
+      "name_ar": "مون بلان",
+      "type": "Cakes",
+      "type_ar": "قوالب حلوى",
+      "price": 42,
+      "price_is_demo": true,
+      "text": "Meringue, chestnut cream with rum, candied chestnut pieces and vanilla chantilly.",
+      "text_ar": "ميرانغ وكريم كستناء بالروم وقطع كستناء مسكّرة وشانتيه بالفانيلا.",
+      "photos": [
+        "photos/mont-blanc-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/DhZ62-lRQjy/",
+      "posted": "2026-12-26"
+    },
+    {
+      "id": "chocolate-yule-log",
+      "name": "Chocolate yule log",
+      "name_ar": "بوش دي نويل بالشوكولا",
+      "type": "Yule logs",
+      "type_ar": "بوش دي نويل",
+      "price": 30,
+      "price_is_demo": true,
+      "sizes": [
+        "10 cm",
+        "25 cm",
+        "30 cm",
+        "40 cm",
+        "50 cm"
+      ],
+      "text": "Rolled chocolate sponge with 70% dark chocolate chantilly.",
+      "text_ar": "كيك شوكولا ملفوف مع شانتيه الشوكولا الداكنة ٧٠٪.",
+      "photos": [
+        "photos/chocolate-yule-log-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/Dg70PhsgIEU/",
+      "posted": "2026-12-14"
+    },
+    {
+      "id": "mogador-yule-log",
+      "name": "Mogador yule log",
+      "name_ar": "بوش موغادور",
+      "type": "Yule logs",
+      "type_ar": "بوش دي نويل",
+      "price": 34,
+      "price_is_demo": true,
+      "sizes": [
+        "10 cm",
+        "25 cm",
+        "50 cm"
+      ],
+      "text": "Hazelnut praline cream, dark chocolate mousse and chocolate sponge.",
+      "text_ar": "كريم برالينيه البندق وموس الشوكولا الداكنة مع كيك الشوكولا.",
+      "photos": [
+        "photos/mogador-yule-log-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/Dg70PhsgIEU/",
+      "posted": "2026-12-14"
+    },
+    {
+      "id": "chocolate-truffles",
+      "name": "Box of chocolate truffles",
+      "name_ar": "علبة ترافل الشوكولا",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "Small truffles with a dark chocolate heart, boxed for the holidays.",
+      "text_ar": "حبات ترافل صغيرة بقلب من الشوكولا الداكنة في علبة للأعياد.",
+      "photos": [
+        "photos/chocolate-truffles-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/Dg96uOzFYOJ/",
+      "posted": "2026-12-15"
+    },
+    {
+      "id": "christmas-lollipop",
+      "name": "Christmas chocolate lollipop",
+      "name_ar": "مصاصة شوكولا الميلاد",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "Chocolate on a stick with reindeer and Santa designs.",
+      "text_ar": "شوكولا على عود برسومات الغزلان وبابا نويل.",
+      "photos": [
+        "photos/christmas-lollipop-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/DhIUukePXDn/",
+      "posted": "2026-12-19"
+    },
+    {
+      "id": "chocolate-christmas-tree",
+      "name": "Chocolate Christmas tree",
+      "name_ar": "شجرة ميلاد من الشوكولا",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 20,
+      "price_is_demo": true,
+      "text": "Trees and a wreath shaped from chocolate for the festive table.",
+      "text_ar": "أشجار وإكليل مصنوعة من الشوكولا لمائدة العيد.",
+      "photos": [
+        "photos/chocolate-christmas-tree-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/DhLSMHEvXwJ/",
+      "posted": "2026-12-20"
+    },
+    {
+      "id": "lemon-meringue-tart",
+      "name": "Lemon meringue tartlet",
+      "name_ar": "تارت الليمون بالميرانغ",
+      "type": "Tarts",
+      "type_ar": "تارت",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "Sweet pastry, almond cream, lemon confit and light meringue.",
+      "text_ar": "عجينة حلوة وكريم اللوز ومربّى الليمون وميرانغ خفيف.",
+      "photos": [
+        "photos/lemon-meringue-tart-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/Df6yRpihVr1/",
+      "posted": "2026-11-19"
+    },
+    {
+      "id": "petit-caraibes",
+      "name": "Petit Caraïbes",
+      "name_ar": "بوتي كاراييب",
+      "type": "Pastries",
+      "type_ar": "قطع حلوى",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "A small dark chocolate pastry that is soft and crisp.",
+      "text_ar": "قطعة صغيرة من الشوكولا الداكنة، طرية ومقرمشة.",
+      "photos": [
+        "photos/petit-caraibes-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/Df1u5fCAbWF/",
+      "posted": "2026-11-17"
+    },
+    {
+      "id": "pistachio-ice-bar",
+      "name": "Pistachio ice cream bar",
+      "name_ar": "لوح بوظة بالفستق",
+      "type": "Ice cream",
+      "type_ar": "بوظة",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Pistachio ice cream with nuts inside a chocolate shell.",
+      "text_ar": "بوظة الفستق مع المكسرات داخل غلاف من الشوكولا.",
+      "photos": [
+        "photos/pistachio-ice-bar-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/DbsyYtbs_aN/",
+      "posted": "2026-08-06"
+    },
+    {
+      "id": "mango-strawberry-bombe",
+      "name": "Mango strawberry ice bombe",
+      "name_ar": "بومب بوظة مانغو وفريز",
+      "type": "Ice cream",
+      "type_ar": "بوظة",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "A bright yellow dome of mango and strawberry ice cream.",
+      "text_ar": "قبّة صفراء من بوظة المانغو والفراولة.",
+      "photos": [
+        "photos/mango-strawberry-bombe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cannelle.beirut/p/DakQQgxsG6A/",
+      "posted": "2026-07-09"
+    }
+  ],
+  "research": {
+    "followers": 27062,
+    "last_post": "2026-12-28",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The only bio links are a Linktree (holiday menu PDF, Instagram, Facebook) and maps; cannelle-patisserie.com does not open (checked 1 January 2027).",
+    "domain_idea": "cannellebeirut.com",
+    "personal_line": "I liked your midnight chocolate tart, with the choux set out like a clock for New Year.",
+    "missing": [
+      "phone and WhatsApp (not published)",
+      "street addresses",
+      "opening hours",
+      "delivery",
+      "payment",
+      "exchange policy",
+      "all prices are demo",
+      "the map link is for one of several branches"
+    ]
+  }
+}
