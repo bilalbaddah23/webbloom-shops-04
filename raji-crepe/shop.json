@@ -23,8 +23,8 @@
   "address_ar": "شارع عزمي، جانب سنتر ناجي، طرابلس؛ فرع ثانٍ في الكورة مقابل المخفر",
   "hours": "12pm to 11pm",
   "hours_ar": "من ١٢ ظهراً حتى ١١ ليلاً",
-  "delivery": "Delivery available",
-  "delivery_ar": "التوصيل متوفّر",
+  "delivery": "Delivery available, call to order",
+  "delivery_ar": "التوصيل متوفّر، اتصلوا للطلب",
   "currency": "USD",
   "products": [
     {
@@ -108,6 +108,22 @@
       "posted": "2026-09-04"
     },
     {
+      "id": "cinnamon-roll",
+      "name": "Cinnamon roll",
+      "name_ar": "سينابون",
+      "type": "Cinnamon rolls",
+      "type_ar": "سينابون",
+      "price": 2.25,
+      "price_is_demo": false,
+      "text": "Soft rolls with Lotus, pistachio or white chocolate toppings.",
+      "text_ar": "لفائف طرية بطبقة لوتس أو فستق أو شوكولا بيضاء.",
+      "photos": [
+        "photos/cinnamon-roll-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/Dd6qwqEAF83/",
+      "posted": "2026-09-30"
+    },
+    {
       "id": "cookie-floss-box",
       "name": "Candy floss cookie box",
       "name_ar": "بوكس كوكيز مع غزل البنات",
@@ -140,20 +156,20 @@
       "posted": "2026-08-12"
     },
     {
-      "id": "cinnamon-roll",
-      "name": "Cinnamon roll",
-      "name_ar": "سينابون",
-      "type": "Cinnamon rolls",
-      "type_ar": "سينابون",
-      "price": 2.25,
+      "id": "eclair-box",
+      "name": "Mini choux box",
+      "name_ar": "بوكس إكلير صغير",
+      "type": "Donuts and eclairs",
+      "type_ar": "دونات وإكلير",
+      "price": 3.4,
       "price_is_demo": false,
-      "text": "Soft rolls with Lotus, pistachio or white chocolate toppings.",
-      "text_ar": "لفائف طرية بطبقة لوتس أو فستق أو شوكولا بيضاء.",
+      "text": "Small choux pieces striped with chocolate and pistachio.",
+      "text_ar": "حبات شو صغيرة مخططة بالشوكولا والفستق.",
       "photos": [
-        "photos/cinnamon-roll-1.jpg"
+        "photos/eclair-box-1.jpg"
       ],
-      "post": "https://www.instagram.com/rajicrepe/p/Dd6qwqEAF83/",
-      "posted": "2026-09-30"
+      "post": "https://www.instagram.com/rajicrepe/p/DcOPGYbgFtF/",
+      "posted": "2026-08-19"
     },
     {
       "id": "filled-donut",
@@ -169,7 +185,8 @@
         "photos/filled-donut-1.jpg"
       ],
       "post": "https://www.instagram.com/rajicrepe/p/DcLyQXoAFZV/",
-      "posted": "2026-08-18"
+      "posted": "2026-08-18",
+      "hidden": true
     },
     {
       "id": "eclair",
@@ -185,23 +202,8 @@
         "photos/eclair-1.jpg"
       ],
       "post": "https://www.instagram.com/rajicrepe/p/DcLyQXoAFZV/",
-      "posted": "2026-08-18"
-    },
-    {
-      "id": "eclair-box",
-      "name": "Mini choux box",
-      "name_ar": "بوكس إكلير صغير",
-      "type": "Donuts and eclairs",
-      "type_ar": "دونات وإكلير",
-      "price": 3.4,
-      "price_is_demo": false,
-      "text": "Small choux pieces striped with chocolate and pistachio.",
-      "text_ar": "حبات شو صغيرة مخططة بالشوكولا والفستق.",
-      "photos": [
-        "photos/eclair-box-1.jpg"
-      ],
-      "post": "https://www.instagram.com/rajicrepe/p/DcOPGYbgFtF/",
-      "posted": "2026-08-19"
+      "posted": "2026-08-18",
+      "hidden": true
     }
   ],
   "research": {
