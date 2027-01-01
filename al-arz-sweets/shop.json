@@ -1,0 +1,257 @@
+{
+  "name": "Al Arz Al Akhdar Sweets",
+  "name_ar": "حلويات الأرز الأخضر",
+  "sells": "Arabic sweets, knafeh, qatayef and cakes",
+  "sells_ar": "حلو عربي وكنافة وقطايف وقوالب كيك",
+  "look": "soft",
+  "colors": {
+    "main": "#14532d",
+    "background": "#fbfaf4"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Authentic Arabic sweets since 1990",
+  "tagline_ar": "الأصالة بالأرز منذ ١٩٩٠",
+  "about": "Al Arz Al Akhdar has made Arabic sweets in Tripoli since 1990. The shop in Qobbeh makes trays of sweets, knafeh, qatayef, maamoul and celebration cakes.",
+  "about_ar": "حلويات الأرز الأخضر تصنع الحلو العربي في طرابلس منذ ١٩٩٠. في القبة تجدون صواني الحلو والكنافة والقطايف والمعمول وقوالب المناسبات.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "instagram": "alarzsweets.lb",
+  "phone": "+961 3 383 620",
+  "address": "Arz Street, Qobbeh, Tripoli",
+  "address_ar": "شارع الأرز، القبة، طرابلس",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "sweets-tray",
+      "name": "Arabic sweets tray",
+      "name_ar": "صينية حلو عربي",
+      "type": "Arabic sweets",
+      "type_ar": "حلو عربي",
+      "price": 20,
+      "price_is_demo": true,
+      "sizes": [
+        "1 kg"
+      ],
+      "text": "A round tray of mixed sweets with cream, nuts and pistachio.",
+      "text_ar": "صينية دائرية من الحلو المشكّل مع القشطة والمكسرات والفستق.",
+      "photos": [
+        "photos/sweets-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/DhaNq0YIwXP/",
+      "posted": "2026-12-26"
+    },
+    {
+      "id": "istanbuliyeh",
+      "name": "Istanbuliyeh with ashta",
+      "name_ar": "اسطنبولية بالقشطة",
+      "type": "Arabic sweets",
+      "type_ar": "حلو عربي",
+      "price": 16,
+      "price_is_demo": true,
+      "sizes": [
+        "1 kg"
+      ],
+      "text": "Layers of pistachio and ashta cream.",
+      "text_ar": "طبقات من الفستق والقشطة.",
+      "photos": [
+        "photos/istanbuliyeh-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/DhSb5UEogzC/",
+      "posted": "2026-12-23"
+    },
+    {
+      "id": "knafeh",
+      "name": "Cheese knafeh",
+      "name_ar": "كنافة بالجبنة",
+      "type": "Knafeh and qatayef",
+      "type_ar": "كنافة وقطايف",
+      "price": 4,
+      "price_is_demo": true,
+      "text": "Hot knafeh with stretchy cheese.",
+      "text_ar": "كنافة سخنة بجبنة تمطّ.",
+      "photos": [
+        "photos/knafeh-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/Dd1T1G9oKm-/",
+      "posted": "2026-09-28"
+    },
+    {
+      "id": "ashta-maamoul",
+      "name": "Maamoul with ashta",
+      "name_ar": "معمول بالقشطة",
+      "type": "Arabic sweets",
+      "type_ar": "حلو عربي",
+      "price": 18,
+      "price_is_demo": true,
+      "sizes": [
+        "1 kg"
+      ],
+      "text": "Maamoul filled and topped with ashta cream.",
+      "text_ar": "معمول محشو ومغطّى بالقشطة.",
+      "photos": [
+        "photos/ashta-maamoul-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/DfHgOSAofQL/",
+      "posted": "2026-10-30"
+    },
+    {
+      "id": "ashta-qatayef",
+      "name": "Qatayef with ashta",
+      "name_ar": "قطايف بالقشطة",
+      "type": "Knafeh and qatayef",
+      "type_ar": "كنافة وقطايف",
+      "price": 14,
+      "price_is_demo": true,
+      "sizes": [
+        "1 kg"
+      ],
+      "text": "Open qatayef with cream, pistachio and syrup.",
+      "text_ar": "قطايف مفتوحة بالقشطة والفستق والقطر.",
+      "photos": [
+        "photos/ashta-qatayef-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/DdoZ-EkIZqa/",
+      "posted": "2026-09-23"
+    },
+    {
+      "id": "walnut-qatayef",
+      "name": "Walnut qatayef",
+      "name_ar": "قطايف بالجوز",
+      "type": "Knafeh and qatayef",
+      "type_ar": "كنافة وقطايف",
+      "price": 10,
+      "price_is_demo": true,
+      "sizes": [
+        "1 kg"
+      ],
+      "text": "Qatayef filled with walnuts, ready for frying.",
+      "text_ar": "قطايف محشوة بالجوز، جاهزة للقلي.",
+      "photos": [
+        "photos/walnut-qatayef-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/DgdGQd4Mhkq/",
+      "posted": "2026-12-02"
+    },
+    {
+      "id": "mshabbak-awameh",
+      "name": "Mshabbak and awameh",
+      "name_ar": "مشبك وعوامة",
+      "type": "Arabic sweets",
+      "type_ar": "حلو عربي",
+      "price": 8,
+      "price_is_demo": true,
+      "sizes": [
+        "1 kg"
+      ],
+      "text": "Crisp fried sweets covered in syrup.",
+      "text_ar": "حلو مقلي مقرمش بالقطر.",
+      "photos": [
+        "photos/mshabbak-awameh-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/DerGtYwoE2l/",
+      "posted": "2026-10-19"
+    },
+    {
+      "id": "qashtouta",
+      "name": "Qashtouta",
+      "name_ar": "قشطوطة",
+      "type": "Chocolate and desserts",
+      "type_ar": "شوكولا وحلويات",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "A soft milk cake with Lotus or pistachio sauce.",
+      "text_ar": "كيكة الحليب الطرية بصلصة اللوتس أو الفستق.",
+      "photos": [
+        "photos/qashtouta-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/reel/Dc3WFVDIpix/",
+      "posted": "2026-09-04"
+    },
+    {
+      "id": "pistachio-chocolate",
+      "name": "Pistachio chocolate",
+      "name_ar": "شوكولا بالفستق",
+      "type": "Chocolate and desserts",
+      "type_ar": "شوكولا وحلويات",
+      "price": 20,
+      "price_is_demo": true,
+      "sizes": [
+        "1 kg"
+      ],
+      "text": "Chocolate pieces filled with pistachio.",
+      "text_ar": "حبات شوكولا محشوة بالفستق.",
+      "photos": [
+        "photos/pistachio-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/p/DYuCL9OoVvu/",
+      "posted": "2026-05-24"
+    },
+    {
+      "id": "lotus-cake",
+      "name": "Lotus cake",
+      "name_ar": "قالب لوتس",
+      "type": "Cakes",
+      "type_ar": "قوالب كيك",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "A Lotus cake wrapped in chocolate fingers.",
+      "text_ar": "قالب لوتس محاط بأصابع الشوكولا.",
+      "photos": [
+        "photos/lotus-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/p/Dde7IZCCByw/",
+      "posted": "2026-09-19"
+    },
+    {
+      "id": "flower-cake",
+      "name": "Flower cake",
+      "name_ar": "قالب بالورود",
+      "type": "Cakes",
+      "type_ar": "قوالب كيك",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A white cake decorated with cream flowers.",
+      "text_ar": "قالب أبيض مزيّن بورود من الكريمة.",
+      "photos": [
+        "photos/flower-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/p/Dde7IZCCByw/",
+      "posted": "2026-09-19"
+    },
+    {
+      "id": "heart-birthday-cake",
+      "name": "Birthday heart cake",
+      "name_ar": "قالب عيد ميلاد بقلب",
+      "type": "Cakes",
+      "type_ar": "قوالب كيك",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A white cake with a red heart, ribbon and your message.",
+      "text_ar": "قالب أبيض بقلب أحمر وشريطة ورسالتك.",
+      "photos": [
+        "photos/heart-birthday-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alarzsweets.lb/p/Dde7IZCCByw/",
+      "posted": "2026-09-19"
+    }
+  ],
+  "research": {
+    "followers": 12615,
+    "last_post": "2026-12-29",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio has no website link; alarzsweets.com is a dead address, and a Google search for the name shows only social pages and a directory.",
+    "domain_idea": "alarzsweets.com",
+    "personal_line": "The video of your knafeh cheese stretching made me hungry.",
+    "missing": [
+      "WhatsApp (the page gives phone numbers without saying WhatsApp)",
+      "map link",
+      "opening hours",
+      "delivery",
+      "payment",
+      "exchange policy",
+      "all prices are estimates",
+      "a hiring post shows 03/338620 while the bio shows 03/383620, please check"
+    ]
+  }
+}
