@@ -25,70 +25,6 @@
   "currency": "USD",
   "products": [
     {
-      "id": "new-year-2027-cake",
-      "name": "New Year 2027 cake",
-      "name_ar": "قالب رأس السنة ٢٠٢٧",
-      "type": "Cakes",
-      "type_ar": "قوالب حلوى",
-      "price": 40,
-      "price_is_demo": true,
-      "text": "A tall cream cake with gold drips and 2027 on the side.",
-      "text_ar": "قالب كريما مرتفع مع خطوط ذهبية ورقم ٢٠٢٧.",
-      "photos": [
-        "photos/new-year-2027-cake-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/Dhhn6yrjrgf/",
-      "posted": "2026-12-29"
-    },
-    {
-      "id": "santa-croissant",
-      "name": "Santa hat croissant",
-      "name_ar": "كرواسان قبعة بابا نويل",
-      "type": "Croissants",
-      "type_ar": "كرواسان",
-      "price": 5,
-      "price_is_demo": true,
-      "text": "Croissants dipped to look like little Santa hats.",
-      "text_ar": "كرواسان مغطّس على شكل قبعة بابا نويل.",
-      "photos": [
-        "photos/santa-croissant-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/DhNRzHrDnk5/",
-      "posted": "2026-12-21"
-    },
-    {
-      "id": "holiday-chocolate-tray",
-      "name": "Holiday chocolate tray",
-      "name_ar": "صينية شوكولا العيد",
-      "type": "Chocolates",
-      "type_ar": "شوكولا",
-      "price": 45,
-      "price_is_demo": true,
-      "text": "Wrapped chocolates in blue, silver and gold, arranged on trays.",
-      "text_ar": "حبات شوكولا مغلّفة بالأزرق والفضي والذهبي على صوانٍ.",
-      "photos": [
-        "photos/holiday-chocolate-tray-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/DhP2VZ9ji1q/",
-      "posted": "2026-12-22"
-    },
-    {
-      "id": "chocolate-gift-box",
-      "name": "Chocolate gift box",
-      "name_ar": "علبة هدايا شوكولا",
-      "type": "Chocolates",
-      "type_ar": "شوكولا",
-      "price": 28,
-      "price_is_demo": true,
-      "text": "A black box with chocolate slabs and coloured bites.",
-      "text_ar": "علبة سوداء فيها ألواح شوكولا وحبات ملوّنة.",
-      "photos": [
-        "photos/chocolate-gift-box-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/DhaDBc5DnYO/",
-      "posted": "2026-12-26"
-    },
-    {
       "id": "berry-pavlova-wreath",
       "name": "Berry pavlova wreath",
       "name_ar": "إكليل بافلوفا بالتوت",
@@ -103,70 +39,6 @@
       ],
       "post": "https://www.instagram.com/fiora.patisserie/p/DhIbnNKEaZN/",
       "posted": "2026-12-19"
-    },
-    {
-      "id": "red-ribbon-cake",
-      "name": "Red ribbon cake",
-      "name_ar": "قالب الشرائط الحمراء",
-      "type": "Cakes",
-      "type_ar": "قوالب حلوى",
-      "price": 45,
-      "price_is_demo": true,
-      "text": "A cake covered in curled red ribbons.",
-      "text_ar": "قالب مغطّى بشرائط حمراء ملتفّة.",
-      "photos": [
-        "photos/red-ribbon-cake-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/DhLSO67OTyy/",
-      "posted": "2026-12-20"
-    },
-    {
-      "id": "christmas-tree-cake",
-      "name": "Christmas tree cake",
-      "name_ar": "قالب شجرة الميلاد",
-      "type": "Cakes",
-      "type_ar": "قوالب حلوى",
-      "price": 40,
-      "price_is_demo": true,
-      "text": "A green piped tree cake with a yellow star.",
-      "text_ar": "قالب على شكل شجرة خضراء مع نجمة صفراء.",
-      "photos": [
-        "photos/christmas-tree-cake-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/DhAfMXyEQKJ/",
-      "posted": "2026-12-16"
-    },
-    {
-      "id": "macaron-tower",
-      "name": "Christmas macaron tower",
-      "name_ar": "برج ماكرون الميلاد",
-      "type": "Macarons",
-      "type_ar": "ماكرون",
-      "price": 70,
-      "price_is_demo": true,
-      "text": "Red and green macarons stacked high with ribbons.",
-      "text_ar": "ماكرون أحمر وأخضر مكدّس على شكل برج مع شرائط.",
-      "photos": [
-        "photos/macaron-tower-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/DhAfMXyEQKJ/",
-      "posted": "2026-12-16"
-    },
-    {
-      "id": "santa-dome",
-      "name": "Santa hat dessert",
-      "name_ar": "حلوى قبعة بابا نويل",
-      "type": "Desserts",
-      "type_ar": "حلويات",
-      "price": 6,
-      "price_is_demo": true,
-      "text": "A glossy red dome with a coconut trim.",
-      "text_ar": "قبّة حمراء لامعة مع حافة من جوز الهند.",
-      "photos": [
-        "photos/santa-dome-1.jpg"
-      ],
-      "post": "https://www.instagram.com/fiora.patisserie/p/Dg2iWRqDSRI/",
-      "posted": "2026-12-12"
     },
     {
       "id": "mont-blanc-tartlet",
@@ -185,6 +57,22 @@
       "posted": "2026-12-12"
     },
     {
+      "id": "chocolate-gift-box",
+      "name": "Chocolate gift box",
+      "name_ar": "علبة هدايا شوكولا",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "A black box with chocolate slabs and coloured bites.",
+      "text_ar": "علبة سوداء فيها ألواح شوكولا وحبات ملوّنة.",
+      "photos": [
+        "photos/chocolate-gift-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/DhaDBc5DnYO/",
+      "posted": "2026-12-26"
+    },
+    {
       "id": "macaron-drip-cake",
       "name": "Macaron drip cake",
       "name_ar": "قالب بالماكرون",
@@ -199,6 +87,118 @@
       ],
       "post": "https://www.instagram.com/fiora.patisserie/p/DgpKLMYEe3B/",
       "posted": "2026-12-07"
+    },
+    {
+      "id": "red-ribbon-cake",
+      "name": "Red ribbon cake",
+      "name_ar": "قالب الشرائط الحمراء",
+      "type": "Cakes",
+      "type_ar": "قوالب حلوى",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A cake covered in curled red ribbons.",
+      "text_ar": "قالب مغطّى بشرائط حمراء ملتفّة.",
+      "photos": [
+        "photos/red-ribbon-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/DhLSO67OTyy/",
+      "posted": "2026-12-20"
+    },
+    {
+      "id": "holiday-chocolate-tray",
+      "name": "Holiday chocolate tray",
+      "name_ar": "صينية شوكولا العيد",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "Wrapped chocolates in blue, silver and gold, arranged on trays.",
+      "text_ar": "حبات شوكولا مغلّفة بالأزرق والفضي والذهبي على صوانٍ.",
+      "photos": [
+        "photos/holiday-chocolate-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/DhP2VZ9ji1q/",
+      "posted": "2026-12-22"
+    },
+    {
+      "id": "new-year-2027-cake",
+      "name": "New Year 2027 cake",
+      "name_ar": "قالب رأس السنة ٢٠٢٧",
+      "type": "Cakes",
+      "type_ar": "قوالب حلوى",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A tall cream cake with gold drips and 2027 on the side.",
+      "text_ar": "قالب كريما مرتفع مع خطوط ذهبية ورقم ٢٠٢٧.",
+      "photos": [
+        "photos/new-year-2027-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/Dhhn6yrjrgf/",
+      "posted": "2026-12-29"
+    },
+    {
+      "id": "macaron-tower",
+      "name": "Christmas macaron tower",
+      "name_ar": "برج ماكرون الميلاد",
+      "type": "Macarons",
+      "type_ar": "ماكرون",
+      "price": 70,
+      "price_is_demo": true,
+      "text": "Red and green macarons stacked high with ribbons.",
+      "text_ar": "ماكرون أحمر وأخضر مكدّس على شكل برج مع شرائط.",
+      "photos": [
+        "photos/macaron-tower-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/DhAfMXyEQKJ/",
+      "posted": "2026-12-16"
+    },
+    {
+      "id": "santa-croissant",
+      "name": "Santa hat croissant",
+      "name_ar": "كرواسان قبعة بابا نويل",
+      "type": "Croissants",
+      "type_ar": "كرواسان",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Croissants dipped to look like little Santa hats.",
+      "text_ar": "كرواسان مغطّس على شكل قبعة بابا نويل.",
+      "photos": [
+        "photos/santa-croissant-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/DhNRzHrDnk5/",
+      "posted": "2026-12-21"
+    },
+    {
+      "id": "santa-dome",
+      "name": "Santa hat dessert",
+      "name_ar": "حلوى قبعة بابا نويل",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "A glossy red dome with a coconut trim.",
+      "text_ar": "قبّة حمراء لامعة مع حافة من جوز الهند.",
+      "photos": [
+        "photos/santa-dome-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/Dg2iWRqDSRI/",
+      "posted": "2026-12-12"
+    },
+    {
+      "id": "christmas-tree-cake",
+      "name": "Christmas tree cake",
+      "name_ar": "قالب شجرة الميلاد",
+      "type": "Cakes",
+      "type_ar": "قوالب حلوى",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A green piped tree cake with a yellow star.",
+      "text_ar": "قالب على شكل شجرة خضراء مع نجمة صفراء.",
+      "photos": [
+        "photos/christmas-tree-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/fiora.patisserie/p/DhAfMXyEQKJ/",
+      "posted": "2026-12-16"
     },
     {
       "id": "little-tree-cake",
