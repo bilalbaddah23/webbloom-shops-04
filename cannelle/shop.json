@@ -69,22 +69,6 @@
       "posted": "2026-08-06"
     },
     {
-      "id": "mango-strawberry-bombe",
-      "name": "Mango strawberry ice bombe",
-      "name_ar": "بومب بوظة مانغو وفريز",
-      "type": "Ice cream",
-      "type_ar": "بوظة",
-      "price": 28,
-      "price_is_demo": true,
-      "text": "A bright yellow dome of mango and strawberry ice cream.",
-      "text_ar": "قبّة صفراء من بوظة المانغو والفراولة.",
-      "photos": [
-        "photos/mango-strawberry-bombe-1.jpg"
-      ],
-      "post": "https://www.instagram.com/cannelle.beirut/p/DakQQgxsG6A/",
-      "posted": "2026-07-09"
-    },
-    {
       "id": "mont-blanc",
       "name": "Mont Blanc",
       "name_ar": "مون بلان",
@@ -240,7 +224,8 @@
       "payment",
       "exchange policy",
       "all prices are demo",
-      "the map link is for one of several branches"
+      "the map link is for one of several branches",
+      "one photo was removed because Instagram labels it as AI content"
     ]
   }
 }
