@@ -1,0 +1,189 @@
+{
+  "name": "Paradise Cafe",
+  "name_ar": "بارادايس كافيه",
+  "sells": "Breakfast, hot and cold drinks and desserts",
+  "sells_ar": "ترويقة ومشروبات ساخنة وباردة وحلويات",
+  "look": "bold",
+  "colors": {
+    "main": "#0f3d24",
+    "background": "#f7faf5"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Cozy vibes and delicious flavours",
+  "tagline_ar": "أجواء دافية وطعمات طيبة",
+  "about": "Paradise is a garden-style cafe on Mino Street in El Mina, Tripoli, with all-day breakfast, drinks and desserts. It also hosts private events.",
+  "about_ar": "بارادايس كافيه بأجواء الحديقة في شارع مينو بالميناء، طرابلس. ترويقة طوال النهار ومشروبات وحلويات، ويستقبل المناسبات الخاصة.",
+  "city": "El Mina, Tripoli",
+  "city_ar": "الميناء، طرابلس",
+  "instagram": "__paradise_cafe__",
+  "address": "Mino Street, El Mina, Tripoli",
+  "address_ar": "شارع مينو، الميناء، طرابلس",
+  "hours": "Monday to Saturday, 10am to 12am; closed Sunday",
+  "hours_ar": "من الاثنين إلى السبت، من ١٠ صباحاً حتى ١٢ ليلاً؛ الأحد مغلق",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "breakfast-for-two",
+      "name": "Breakfast for two",
+      "name_ar": "ترويقة لشخصين",
+      "type": "Breakfast",
+      "type_ar": "ترويقة",
+      "price": 16,
+      "price_is_demo": false,
+      "text": "A Lebanese breakfast table with eggs, labneh, cheese and olives.",
+      "text_ar": "ترويقة لبنانية مع بيض ولبنة وأجبان وزيتون.",
+      "photos": [
+        "photos/breakfast-for-two-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DYSVqSFiKU3/",
+      "posted": "2026-05-13"
+    },
+    {
+      "id": "ice-cream-nachos",
+      "name": "Ice cream nachos",
+      "name_ar": "ناتشوز آيس كريم",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 7,
+      "price_is_demo": false,
+      "text": "Scoops of ice cream with small cones, sauce and toppings.",
+      "text_ar": "طابات آيس كريم مع كورنيه صغير وصلصة وإضافات.",
+      "photos": [
+        "photos/ice-cream-nachos-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DbTgqtPC_Xv/",
+      "posted": "2026-07-27"
+    },
+    {
+      "id": "tiramisu-shake",
+      "name": "Tiramisu shake",
+      "name_ar": "تيراميسو شيك",
+      "type": "Cold drinks",
+      "type_ar": "مشروبات باردة",
+      "price": 6.3,
+      "price_is_demo": false,
+      "text": "A creamy shake served in a bubble glass.",
+      "text_ar": "شيك كريمي يُقدَّم بكأس فقاعات.",
+      "photos": [
+        "photos/tiramisu-shake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DOY2VCNAgwC/",
+      "posted": "2025-09-09"
+    },
+    {
+      "id": "mocktails",
+      "name": "Mocktails",
+      "name_ar": "موكتيل",
+      "type": "Cold drinks",
+      "type_ar": "مشروبات باردة",
+      "price": 4.3,
+      "price_is_demo": false,
+      "text": "Colourful fruit drinks without alcohol.",
+      "text_ar": "مشروبات فواكه ملوّنة بدون كحول.",
+      "photos": [
+        "photos/mocktails-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DaVunR4ismc/",
+      "posted": "2026-07-03"
+    },
+    {
+      "id": "teddy-bear-juice",
+      "name": "Teddy bear juice",
+      "name_ar": "عصير الدبدوب",
+      "type": "Cold drinks",
+      "type_ar": "مشروبات باردة",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Juice in a bear-shaped bottle you can take away.",
+      "text_ar": "عصير بقنينة على شكل دبدوب للأخذ معك.",
+      "photos": [
+        "photos/teddy-bear-juice-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DalO75eiF6N/",
+      "posted": "2026-07-09"
+    },
+    {
+      "id": "mushroom-cup",
+      "name": "Mushroom cup drink",
+      "name_ar": "مشروب كوب الفطر",
+      "type": "Cold drinks",
+      "type_ar": "مشروبات باردة",
+      "price": 5.5,
+      "price_is_demo": true,
+      "text": "A creamy drink in a mushroom-shaped glass with crumbs on top.",
+      "text_ar": "مشروب كريمي بكأس على شكل فطر مع فتات على الوجه.",
+      "photos": [
+        "photos/mushroom-cup-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DNlfknZIojF/",
+      "posted": "2025-08-20"
+    },
+    {
+      "id": "labneh-plate",
+      "name": "Labneh with olive oil",
+      "name_ar": "لبنة بزيت الزيتون",
+      "type": "Breakfast",
+      "type_ar": "ترويقة",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "Labneh with olive oil, served with jam and honey.",
+      "text_ar": "لبنة بزيت الزيتون، مع المربى والعسل.",
+      "photos": [
+        "photos/labneh-plate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DTgGBT4glub/",
+      "posted": "2026-01-14"
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "Hot chocolate",
+      "name_ar": "هوت شوكلت",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 5,
+      "price_is_demo": false,
+      "text": "Hot chocolate topped with marshmallows and a candy cane.",
+      "text_ar": "هوت شوكلت مع المارشميلو وعصا الحلوى.",
+      "photos": [
+        "photos/hot-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DSxXlehgk8w/",
+      "posted": "2025-12-27"
+    },
+    {
+      "id": "snowman-hot-chocolate",
+      "name": "Snowman hot chocolate",
+      "name_ar": "هوت شوكلت رجل الثلج",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 5.5,
+      "price_is_demo": true,
+      "text": "The winter cup with a marshmallow snowman.",
+      "text_ar": "كوب الشتاء مع رجل ثلج من المارشميلو.",
+      "photos": [
+        "photos/snowman-hot-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/__paradise_cafe__/reel/DhOCmZcCCZn/",
+      "posted": "2026-12-21"
+    }
+  ],
+  "research": {
+    "followers": 7618,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links to a hosted menu page (reeva.online/paradisecafe); paradisecafe.com, printed inside the menu, is only a parked domain.",
+    "domain_idea": "paradisecafemina.com",
+    "personal_line": "Your marshmallow snowman hot chocolate by the Christmas tree is a lovely idea.",
+    "missing": [
+      "phone and WhatsApp",
+      "map link",
+      "delivery",
+      "payment",
+      "exchange policy",
+      "prices of the teddy bear juice, mushroom cup, labneh and snowman cup are estimates",
+      "mocktail price is the menu's 4.30 mocktails",
+      "some photos are cut from video covers"
+    ]
+  }
+}
