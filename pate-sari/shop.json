@@ -1,0 +1,191 @@
+{
+  "name": "Pate Sari",
+  "name_ar": "باتيه ساري",
+  "sells": "Croissants, sweets, knafeh, pizza and drinks",
+  "sells_ar": "كرواسان وحلو وكنافة وبيتزا ومشروبات",
+  "look": "soft",
+  "colors": {
+    "main": "#6b2f0a",
+    "background": "#fff9f2"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Pastry and desserts, fresh daily",
+  "tagline_ar": "معجنات وحلويات طازجة كل يوم",
+  "about": "Pate Sari is a pastry shop in Tripoli, with one branch facing Monla Hospital and another behind the Islami Hospital. Croissants, sweets, knafeh, pizza and drinks.",
+  "about_ar": "باتيه ساري محل معجنات في طرابلس، له فرع مقابل مستشفى المنلا وآخر خلف المستشفى الإسلامي. كرواسان وحلو وكنافة وبيتزا ومشروبات.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "instagram": "patesari.lb",
+  "whatsapp": "96170446255",
+  "phone": "+961 70 446 255",
+  "map": "https://maps.app.goo.gl/M6LXihJtN8VNhzBU8",
+  "address": "City Complex street, facing Monla Hospital; second branch on Azmi street, behind the Islami Hospital, Tripoli",
+  "address_ar": "شارع سيتي كومبلكس مقابل مستشفى المنلا؛ فرع ثانٍ في شارع عزمي خلف المستشفى الإسلامي، طرابلس",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "sari-roll",
+      "name": "Sari roll",
+      "name_ar": "ساري رول",
+      "type": "Croissants and rolls",
+      "type_ar": "كرواسان ولفائف",
+      "price": 4.5,
+      "price_is_demo": false,
+      "text": "Round rolls coated with pistachio or chocolate and nuts.",
+      "text_ar": "لفائف دائرية مغطّاة بالفستق أو بالشوكولا والمكسرات.",
+      "photos": [
+        "photos/sari-roll-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/Dg1-nPbo4dR/",
+      "posted": "2026-12-12"
+    },
+    {
+      "id": "croissant-creme",
+      "name": "Croissant crème",
+      "name_ar": "كرواسان كريم",
+      "type": "Croissants and rolls",
+      "type_ar": "كرواسان ولفائف",
+      "price": 3.9,
+      "price_is_demo": false,
+      "text": "Croissants topped with cream and mango, strawberry or chocolate.",
+      "text_ar": "كرواسان بالكريمة مع المانجو أو الفريز أو الشوكولا.",
+      "photos": [
+        "photos/croissant-creme-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/De_8lzlIY62/",
+      "posted": "2026-10-27"
+    },
+    {
+      "id": "knafeh-croissant",
+      "name": "Knafeh croissant",
+      "name_ar": "كنافة كرواسان",
+      "type": "Croissants and rolls",
+      "type_ar": "كرواسان ولفائف",
+      "price": 5.6,
+      "price_is_demo": false,
+      "text": "A round croissant with knafeh and pistachio.",
+      "text_ar": "كرواسان دائري مع الكنافة والفستق.",
+      "photos": [
+        "photos/knafeh-croissant-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/DfhL8XOCfIA/",
+      "posted": "2026-11-09"
+    },
+    {
+      "id": "cinnamon-rolls",
+      "name": "Cinnamon rolls",
+      "name_ar": "سينابون",
+      "type": "Croissants and rolls",
+      "type_ar": "كرواسان ولفائف",
+      "price": 3.35,
+      "price_is_demo": false,
+      "text": "Rolls with a toasted white swirl on top.",
+      "text_ar": "لفائف تعلوها دوامة بيضاء محمّصة.",
+      "photos": [
+        "photos/cinnamon-rolls-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/DhNoa9CIBWw/",
+      "posted": "2026-12-21"
+    },
+    {
+      "id": "sari-kaake",
+      "name": "Sari's signature bake",
+      "name_ar": "كعكة ساري",
+      "type": "Bakery and pizza",
+      "type_ar": "معجنات وبيتزا",
+      "price": 3.9,
+      "price_is_demo": false,
+      "text": "Golden square bakes with cheese.",
+      "text_ar": "كعكات مربعة محمّرة بالجبنة.",
+      "photos": [
+        "photos/sari-kaake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/DfZqg11xBwD/",
+      "posted": "2026-11-06"
+    },
+    {
+      "id": "margherita-pizza",
+      "name": "Margherita pizza",
+      "name_ar": "بيتزا مارغريتا",
+      "type": "Bakery and pizza",
+      "type_ar": "معجنات وبيتزا",
+      "price": 7.8,
+      "price_is_demo": false,
+      "text": "A 30 to 32 cm pizza; other toppings are made too.",
+      "text_ar": "بيتزا بقطر ٣٠ إلى ٣٢ سم، مع أنواع أخرى.",
+      "photos": [
+        "photos/margherita-pizza-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/DhDb1JIx6P2/",
+      "posted": "2026-12-17"
+    },
+    {
+      "id": "dessert-box",
+      "name": "Dessert box",
+      "name_ar": "علبة حلو",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 4.5,
+      "price_is_demo": true,
+      "text": "Individual desserts in clear boxes, with fruit or chocolate.",
+      "text_ar": "حلويات فردية في علب شفافة، بالفواكه أو الشوكولا.",
+      "photos": [
+        "photos/dessert-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/DhQPqIDoMvi/",
+      "posted": "2026-12-22"
+    },
+    {
+      "id": "sari-tacos",
+      "name": "Sari's tacos",
+      "name_ar": "تاكوز ساري",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 4,
+      "price_is_demo": true,
+      "text": "Sweet tacos filled with cream, mango, pistachio or berries.",
+      "text_ar": "تاكوز حلو محشو بالكريمة مع المانجو أو الفستق أو التوت.",
+      "photos": [
+        "photos/sari-tacos-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/DfXSMZnIQ_A/",
+      "posted": "2026-11-05"
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "Hot chocolate",
+      "name_ar": "هوت شوكلت",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 3.9,
+      "price_is_demo": false,
+      "text": "Hot chocolate with marshmallows; sahlab is also served.",
+      "text_ar": "هوت شوكلت مع المارشميلو، ويتوفّر السحلب أيضاً.",
+      "photos": [
+        "photos/hot-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/patesari.lb/reel/DghxoBluLUD/",
+      "posted": "2026-12-04"
+    }
+  ],
+  "research": {
+    "followers": 25214,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links to a hosted menu (menu.omegasoftware.ca/patesari), WhatsApp, maps and a form; no website of their own was seen.",
+    "domain_idea": "patesari.com",
+    "personal_line": "Your trays of croissants topped with mango and strawberry in your videos made me hungry.",
+    "missing": [
+      "opening hours",
+      "delivery terms and fee",
+      "payment",
+      "exchange policy",
+      "menu prices in Lebanese pounds are converted at 89,500 per dollar",
+      "prices of the dessert box and Sari's tacos are estimates",
+      "photos are cut from video covers",
+      "please check that the square bake in the photo is the menu's كعكة ساري",
+      "the online menu gives Riad El Solh as the address"
+    ]
+  }
+}
