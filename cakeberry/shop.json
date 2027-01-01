@@ -18,28 +18,28 @@
   "city_ar": "الحازمية",
   "instagram": "cakeberry.lb",
   "whatsapp": "96171114050",
-  "phone": "25 457 027",
+  "phone": "+961 25 457 027",
   "address": "MarTakla Square, Hazmieh",
   "address_ar": "ساحة مار تقلا، الحازمية",
-  "delivery": "All across Lebanon",
-  "delivery_ar": "إلى كل لبنان",
+  "delivery": "Delivery to all of Lebanon",
+  "delivery_ar": "توصيل إلى كل لبنان",
   "currency": "USD",
   "products": [
     {
-      "id": "bento-cakes",
-      "name": "New Year bento cake",
-      "name_ar": "بنتو كيك رأس السنة",
-      "type": "Small cakes",
-      "type_ar": "قطع صغيرة",
-      "price": 14,
+      "id": "berry-candle-cake",
+      "name": "Red berry cake",
+      "name_ar": "قالب التوت الأحمر",
+      "type": "Cakes",
+      "type_ar": "قوالب حلوى",
+      "price": 40,
       "price_is_demo": true,
-      "text": "A small single cake with a New Year greeting written on top.",
-      "text_ar": "قالب صغير مع عبارة تهنئة برأس السنة على وجهه.",
+      "text": "Cream piping, fresh red berries and a gold ribbon.",
+      "text_ar": "زخرفة كريما وتوت أحمر طازج وشريطة ذهبية.",
       "photos": [
-        "photos/bento-cakes-1.jpg"
+        "photos/berry-candle-cake-1.jpg"
       ],
-      "post": "https://www.instagram.com/cakeberry.lb/reel/DhaFtMByj4M/",
-      "posted": "2026-12-26"
+      "post": "https://www.instagram.com/cakeberry.lb/p/Dhfc9YBl7rw/",
+      "posted": "2026-12-28"
     },
     {
       "id": "pistachio-galette",
@@ -58,20 +58,20 @@
       "posted": "2026-12-29"
     },
     {
-      "id": "chocolate-galette",
-      "name": "Chocolate galette des rois",
-      "name_ar": "غاليت دي روا بالشوكولا",
-      "type": "Galettes des rois",
-      "type_ar": "غاليت دي روا",
-      "price": 26,
+      "id": "mont-blanc-cake",
+      "name": "Mont Blanc tower cake",
+      "name_ar": "قالب مون بلان طبقات",
+      "type": "Cakes",
+      "type_ar": "قوالب حلوى",
+      "price": 85,
       "price_is_demo": true,
-      "text": "Puff pastry with a leaf pattern and a chocolate piece on top.",
-      "text_ar": "عجينة مورّقة بنقشة أوراق مع قطعة شوكولا على الوجه.",
+      "text": "Tiers of chestnut cream and meringue topped with whole chestnuts.",
+      "text_ar": "طبقات من كريم الكستناء والميرانغ مع حبات كستناء.",
       "photos": [
-        "photos/chocolate-galette-1.jpg"
+        "photos/mont-blanc-cake-1.jpg"
       ],
-      "post": "https://www.instagram.com/cakeberry.lb/p/Dhhuf7nF2-A/",
-      "posted": "2026-12-29"
+      "post": "https://www.instagram.com/cakeberry.lb/p/DhfqxNFl2Fq/",
+      "posted": "2026-12-28"
     },
     {
       "id": "berry-pavlova",
@@ -90,67 +90,35 @@
       "posted": "2026-12-28"
     },
     {
-      "id": "mont-blanc-cake",
-      "name": "Mont Blanc tower cake",
-      "name_ar": "قالب مون بلان طبقات",
+      "id": "chocolate-galette",
+      "name": "Chocolate galette des rois",
+      "name_ar": "غاليت دي روا بالشوكولا",
+      "type": "Galettes des rois",
+      "type_ar": "غاليت دي روا",
+      "price": 26,
+      "price_is_demo": true,
+      "text": "Puff pastry with a leaf pattern and a chocolate piece on top.",
+      "text_ar": "عجينة مورّقة بنقشة أوراق مع قطعة شوكولا على الوجه.",
+      "photos": [
+        "photos/chocolate-galette-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cakeberry.lb/p/Dhhuf7nF2-A/",
+      "posted": "2026-12-29"
+    },
+    {
+      "id": "golden-cake",
+      "name": "Golden drape cake",
+      "name_ar": "القالب الذهبي",
       "type": "Cakes",
       "type_ar": "قوالب حلوى",
-      "price": 85,
+      "price": 75,
       "price_is_demo": true,
-      "text": "Tiers of chestnut cream and meringue topped with whole chestnuts.",
-      "text_ar": "طبقات من كريم الكستناء والميرانغ مع حبات كستناء.",
+      "text": "A tall cake in a flowing gold finish with silver stars.",
+      "text_ar": "قالب مرتفع بغلاف ذهبي منسدل ونجوم فضية.",
       "photos": [
-        "photos/mont-blanc-cake-1.jpg"
+        "photos/golden-cake-1.jpg"
       ],
-      "post": "https://www.instagram.com/cakeberry.lb/p/DhfqxNFl2Fq/",
-      "posted": "2026-12-28"
-    },
-    {
-      "id": "cake-popsicle",
-      "name": "Cake popsicle",
-      "name_ar": "كيك على عود",
-      "type": "Small cakes",
-      "type_ar": "قطع صغيرة",
-      "price": 3.5,
-      "price_is_demo": true,
-      "text": "White coated cake on a stick, decorated in gold and silver for New Year.",
-      "text_ar": "قطعة كيك على عود بتغليف أبيض وزينة ذهبية وفضية.",
-      "photos": [
-        "photos/cake-popsicle-1.jpg"
-      ],
-      "post": "https://www.instagram.com/cakeberry.lb/p/DhfnTs9F7vM/",
-      "posted": "2026-12-28"
-    },
-    {
-      "id": "new-year-tiramisu",
-      "name": "New Year tiramisu",
-      "name_ar": "تيراميسو رأس السنة",
-      "type": "Desserts",
-      "type_ar": "حلويات",
-      "price": 30,
-      "price_is_demo": true,
-      "text": "A round tiramisu with 2027 and stars dusted on the cocoa.",
-      "text_ar": "تيراميسو دائري مع رقم ٢٠٢٧ ونجوم فوق الكاكاو.",
-      "photos": [
-        "photos/new-year-tiramisu-1.jpg"
-      ],
-      "post": "https://www.instagram.com/cakeberry.lb/p/Dhc4MSFF8iQ/",
-      "posted": "2026-12-27"
-    },
-    {
-      "id": "clock-cake",
-      "name": "Countdown clock cake",
-      "name_ar": "قالب ساعة العدّ العكسي",
-      "type": "Cakes",
-      "type_ar": "قوالب حلوى",
-      "price": 80,
-      "price_is_demo": true,
-      "text": "A white clock face with gold numbers set just before midnight.",
-      "text_ar": "ساعة بيضاء بأرقام ذهبية تشير إلى ما قبل منتصف الليل.",
-      "photos": [
-        "photos/clock-cake-1.jpg"
-      ],
-      "post": "https://www.instagram.com/cakeberry.lb/p/Dhc7omPFzZI/",
+      "post": "https://www.instagram.com/cakeberry.lb/p/Dhcw4Q2FzNU/",
       "posted": "2026-12-27"
     },
     {
@@ -170,35 +138,51 @@
       "posted": "2026-12-28"
     },
     {
-      "id": "berry-candle-cake",
-      "name": "Red berry cake",
-      "name_ar": "قالب التوت الأحمر",
-      "type": "Cakes",
-      "type_ar": "قوالب حلوى",
-      "price": 40,
+      "id": "cake-popsicle",
+      "name": "Cake popsicle",
+      "name_ar": "كيك على عود",
+      "type": "Small cakes",
+      "type_ar": "قطع صغيرة",
+      "price": 3.5,
       "price_is_demo": true,
-      "text": "Cream piping, fresh red berries and a gold ribbon.",
-      "text_ar": "زخرفة كريما وتوت أحمر طازج وشريطة ذهبية.",
+      "text": "White coated cake on a stick, decorated in gold and silver for New Year.",
+      "text_ar": "قطعة كيك على عود بتغليف أبيض وزينة ذهبية وفضية.",
       "photos": [
-        "photos/berry-candle-cake-1.jpg"
+        "photos/cake-popsicle-1.jpg"
       ],
-      "post": "https://www.instagram.com/cakeberry.lb/p/Dhfc9YBl7rw/",
+      "post": "https://www.instagram.com/cakeberry.lb/p/DhfnTs9F7vM/",
       "posted": "2026-12-28"
     },
     {
-      "id": "golden-cake",
-      "name": "Golden drape cake",
-      "name_ar": "القالب الذهبي",
+      "id": "clock-cake",
+      "name": "Countdown clock cake",
+      "name_ar": "قالب ساعة العدّ العكسي",
       "type": "Cakes",
       "type_ar": "قوالب حلوى",
-      "price": 75,
+      "price": 80,
       "price_is_demo": true,
-      "text": "A tall cake in a flowing gold finish with silver stars.",
-      "text_ar": "قالب مرتفع بغلاف ذهبي منسدل ونجوم فضية.",
+      "text": "A white clock face with gold numbers set just before midnight.",
+      "text_ar": "ساعة بيضاء بأرقام ذهبية تشير إلى ما قبل منتصف الليل.",
       "photos": [
-        "photos/golden-cake-1.jpg"
+        "photos/clock-cake-1.jpg"
       ],
-      "post": "https://www.instagram.com/cakeberry.lb/p/Dhcw4Q2FzNU/",
+      "post": "https://www.instagram.com/cakeberry.lb/p/Dhc7omPFzZI/",
+      "posted": "2026-12-27"
+    },
+    {
+      "id": "new-year-tiramisu",
+      "name": "New Year tiramisu",
+      "name_ar": "تيراميسو رأس السنة",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A round tiramisu with 2027 and stars dusted on the cocoa.",
+      "text_ar": "تيراميسو دائري مع رقم ٢٠٢٧ ونجوم فوق الكاكاو.",
+      "photos": [
+        "photos/new-year-tiramisu-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cakeberry.lb/p/Dhc4MSFF8iQ/",
       "posted": "2026-12-27"
     },
     {
@@ -216,6 +200,22 @@
       ],
       "post": "https://www.instagram.com/cakeberry.lb/p/DhaJIoZlxB8/",
       "posted": "2026-12-26"
+    },
+    {
+      "id": "bento-cakes",
+      "name": "New Year bento cake",
+      "name_ar": "بنتو كيك رأس السنة",
+      "type": "Small cakes",
+      "type_ar": "قطع صغيرة",
+      "price": 14,
+      "price_is_demo": true,
+      "text": "A small single cake with a New Year greeting written on top.",
+      "text_ar": "قالب صغير مع عبارة تهنئة برأس السنة على وجهه.",
+      "photos": [
+        "photos/bento-cakes-1.jpg"
+      ],
+      "post": "https://www.instagram.com/cakeberry.lb/reel/DhaFtMByj4M/",
+      "posted": "2026-12-26"
     }
   ],
   "research": {
@@ -232,8 +232,7 @@
       "payment",
       "exchange policy",
       "all prices are demo",
-      "WhatsApp is not named in words; 71 114 050 has a chat sign",
-      "landline is shown as 25 457 027, please check"
+      "WhatsApp is not named in words; 71 114 050 has a chat sign"
     ]
   }
 }
