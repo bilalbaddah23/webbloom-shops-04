@@ -1,0 +1,143 @@
+{
+  "name": "Sukar Beirut",
+  "name_ar": "سكر بيروت",
+  "sells": "Specialty coffee, crepes, pain perdu and desserts",
+  "sells_ar": "قهوة مختصة وكريب وبان بيردو وحلويات",
+  "look": "bold",
+  "colors": {
+    "main": "#6e0f1a",
+    "background": "#fbf6ef"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Life needs sugar",
+  "tagline_ar": "الدّني بدّها سكّر",
+  "about": "Sukar Beirut is a coffee house that is back in a new place on Saint Therese, beside Blom Bank, with specialty coffee, crepes, pain perdu and shakes.",
+  "about_ar": "سكر بيروت مقهى رجع بمكان جديد في سانت تيريز، قرب بنك لبنان والمهجر، مع قهوة مختصة وكريب وبان بيردو وشيك.",
+  "city": "Beirut",
+  "city_ar": "بيروت",
+  "instagram": "sukar.beirut",
+  "whatsapp": "96178851835",
+  "phone": "+961 78 851 835",
+  "map": "https://maps.app.goo.gl/61EY947LPr2f9JZk8",
+  "address": "Saint Therese, beside Blom Bank, Beirut",
+  "address_ar": "سانت تيريز، قرب بنك لبنان والمهجر، بيروت",
+  "delivery": "Delivery available",
+  "delivery_ar": "التوصيل متوفّر",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "pain-perdu",
+      "name": "Pain perdu",
+      "name_ar": "بان بيردو",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 7.8,
+      "price_is_demo": false,
+      "text": "Caramelised bread with ice cream, strawberries and berries.",
+      "text_ar": "خبز مكرمل مع الآيس كريم والفريز والتوت.",
+      "photos": [
+        "photos/pain-perdu-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sukar.beirut/reel/DfIU8wpR2q1/",
+      "posted": "2026-10-30"
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "name_ar": "براوني",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 6.1,
+      "price_is_demo": false,
+      "text": "A brownie square with strawberries and chocolate sauce.",
+      "text_ar": "مربع براوني مع الفريز وصلصة الشوكولا.",
+      "photos": [
+        "photos/brownie-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sukar.beirut/reel/Df7pKccxWZf/",
+      "posted": "2026-11-19"
+    },
+    {
+      "id": "tiramisu",
+      "name": "Tiramisu",
+      "name_ar": "تيراميسو",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 5.6,
+      "price_is_demo": false,
+      "text": "Tiramisu with cream on top.",
+      "text_ar": "تيراميسو مع الكريمة على الوجه.",
+      "photos": [
+        "photos/tiramisu-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sukar.beirut/reel/DgQMpDbRHNb/",
+      "posted": "2026-11-27"
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced latte",
+      "name_ar": "آيس لاتيه",
+      "type": "Iced coffee",
+      "type_ar": "قهوة مثلّجة",
+      "price": 5.6,
+      "price_is_demo": false,
+      "text": "Iced latte in a Sukar Beirut cup.",
+      "text_ar": "آيس لاتيه بكوب سكر بيروت.",
+      "photos": [
+        "photos/iced-latte-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sukar.beirut/reel/De-Hq9ZxziT/",
+      "posted": "2026-10-26"
+    },
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "name_ar": "إسبريسو",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 2.2,
+      "price_is_demo": false,
+      "text": "A short strong coffee in a small cup.",
+      "text_ar": "قهوة قصيرة وقوية بفنجان صغير.",
+      "photos": [
+        "photos/espresso-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sukar.beirut/reel/DewzhBiRjR0/",
+      "posted": "2026-10-21"
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "Hot chocolate",
+      "name_ar": "هوت شوكلت",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 5,
+      "price_is_demo": false,
+      "text": "Hot chocolate with whipped cream and cocoa.",
+      "text_ar": "هوت شوكلت مع الكريمة المخفوقة والكاكاو.",
+      "photos": [
+        "photos/hot-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sukar.beirut/reel/Dg24a8XRctA/",
+      "posted": "2026-12-12"
+    }
+  ],
+  "research": {
+    "followers": 8831,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links to a hosted menu (sukarbeirut.menugic.com) and a map; no website of their own was seen.",
+    "domain_idea": "sukarbeirut.com",
+    "personal_line": "I was happy to see Sukar open again on Saint Therese, and the red cups look great.",
+    "missing": [
+      "opening hours (the menu shows 08:00 to 12:00, unclear if it means midnight)",
+      "payment",
+      "exchange policy",
+      "delivery area and fee",
+      "menu prices in Lebanese pounds are converted at 89,500 per dollar",
+      "posts Instagram labels as AI content were not used",
+      "some photos are cut from video covers"
+    ]
+  }
+}
