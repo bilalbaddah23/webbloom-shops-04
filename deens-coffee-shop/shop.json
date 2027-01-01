@@ -1,0 +1,175 @@
+{
+  "name": "Deen's Coffee Shop",
+  "name_ar": "دينز كوفي شوب",
+  "sells": "Specialty coffee, cold drinks and desserts",
+  "sells_ar": "قهوة مختصة ومشروبات باردة وحلويات",
+  "look": "bold",
+  "colors": {
+    "main": "#035e6a",
+    "background": "#f9f4ee"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Where souls get caffeinated",
+  "tagline_ar": "هون الروح بتصحصح",
+  "about": "Deen's is a coffee shop in Tripoli for study, chill and games, with specialty coffee, cold drinks and desserts. Open from 8am to midnight, with delivery.",
+  "about_ar": "دينز كوفي شوب في طرابلس مكان للدرس والراحة والألعاب، مع قهوة مختصة ومشروبات باردة وحلويات. مفتوح من ٨ صباحاً حتى ١٢ ليلاً مع خدمة التوصيل.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "instagram": "deens.coffeeshop",
+  "whatsapp": "96170654521",
+  "phone": "+961 70 654 521",
+  "map": "https://maps.app.goo.gl/WfVpsuSyHuhnJcmB8",
+  "hours": "8am to 12am",
+  "hours_ar": "من ٨ صباحاً حتى ١٢ ليلاً",
+  "delivery": "Delivery available",
+  "delivery_ar": "التوصيل متوفّر",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "hot-chocolate",
+      "name": "Hot chocolate",
+      "name_ar": "هوت شوكلت",
+      "type": "Hot chocolate",
+      "type_ar": "هوت شوكلت",
+      "price": 5,
+      "price_is_demo": false,
+      "text": "Hot chocolate with leaf art, served in a teal cup.",
+      "text_ar": "هوت شوكلت مع رسمة ورقة، يُقدَّم بفنجان أخضر مزرق.",
+      "photos": [
+        "photos/hot-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/Dg4uY7NkbWv/",
+      "posted": "2026-12-13"
+    },
+    {
+      "id": "latte",
+      "name": "Latte",
+      "name_ar": "لاتيه",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 5,
+      "price_is_demo": false,
+      "sizes": [
+        "8 oz",
+        "12 oz"
+      ],
+      "text": "Latte with art poured by hand.",
+      "text_ar": "لاتيه مع رسمة تُصبّ باليد.",
+      "photos": [
+        "photos/latte-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/reel/DhNsmbUB3yZ/",
+      "posted": "2026-12-21"
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "name_ar": "كابتشينو",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 4.44,
+      "price_is_demo": false,
+      "sizes": [
+        "8 oz",
+        "12 oz"
+      ],
+      "text": "A cappuccino with leaf art.",
+      "text_ar": "كابتشينو مع رسمة ورقة.",
+      "photos": [
+        "photos/cappuccino-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/Dg4uY7NkbWv/",
+      "posted": "2026-12-13"
+    },
+    {
+      "id": "flat-white",
+      "name": "Flat white",
+      "name_ar": "فلات وايت",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 4.4,
+      "price_is_demo": false,
+      "text": "Smooth coffee with fine leaf art.",
+      "text_ar": "قهوة ناعمة مع رسمة دقيقة.",
+      "photos": [
+        "photos/flat-white-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/Dee8Ic6oprH/",
+      "posted": "2026-10-14"
+    },
+    {
+      "id": "cortado",
+      "name": "Cortado",
+      "name_ar": "كورتادو",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 4,
+      "price_is_demo": false,
+      "text": "A short coffee with milk in a glass.",
+      "text_ar": "قهوة قصيرة مع حليب في كأس زجاجية.",
+      "photos": [
+        "photos/cortado-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DfM1THexIxu/",
+      "posted": "2026-11-01"
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "name_ar": "أمريكانو",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 3.55,
+      "price_is_demo": false,
+      "sizes": [
+        "8 oz",
+        "12 oz"
+      ],
+      "text": "Black coffee in a white cup.",
+      "text_ar": "قهوة سوداء بفنجان أبيض.",
+      "photos": [
+        "photos/americano-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DdmfTqWxqS6/",
+      "posted": "2026-09-23"
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced latte",
+      "name_ar": "آيس لاتيه",
+      "type": "Iced coffee",
+      "type_ar": "قهوة مثلّجة",
+      "price": 4.44,
+      "price_is_demo": false,
+      "sizes": [
+        "400 ml",
+        "500 ml"
+      ],
+      "text": "Iced latte in a takeaway cup.",
+      "text_ar": "آيس لاتيه بكوب للأخذ.",
+      "photos": [
+        "photos/iced-latte-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DhSv584RpCg/",
+      "posted": "2026-12-23"
+    }
+  ],
+  "research": {
+    "followers": 11447,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links to a menu PDF (machidiac.com) and a map; no website of their own was seen.",
+    "domain_idea": "deenscoffee.com",
+    "personal_line": "I liked your silent study zone on the second floor and the latte art in your photos.",
+    "missing": [
+      "street address",
+      "payment",
+      "exchange policy",
+      "delivery area and fee",
+      "prices are for the smaller cup on the menu PDF",
+      "some photos are cut out from posts with text",
+      "their designed posters were not used: they may be computer-made"
+    ]
+  }
+}
