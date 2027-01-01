@@ -1,0 +1,223 @@
+{
+  "name": "Raji Crepe",
+  "name_ar": "راجي كريب",
+  "sells": "Crepes, mini pancakes, waffles and sweet boxes",
+  "sells_ar": "كريب وميني بان كيك ووافل وبوكسات حلوة",
+  "look": "bold",
+  "colors": {
+    "main": "#5a2d0c",
+    "background": "#fffaf2"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Keeps bad moods away",
+  "tagline_ar": "بيبعد المزاج السيئ",
+  "about": "Raji Crepe makes crepes, mini pancakes and dessert boxes on Azmie Street in Tripoli, with a second branch in Koura. Open from 12pm to 11pm, with delivery.",
+  "about_ar": "راجي كريب في شارع عزمي بطرابلس، وله فرع ثانٍ في الكورة. كريب وميني بان كيك وبوكسات حلوة، من ١٢ ظهراً حتى ١١ ليلاً مع خدمة التوصيل.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "instagram": "rajicrepe",
+  "whatsapp": "96176429661",
+  "phone": "76 429 661",
+  "address": "Azmie Street, next to Naji Center, Tripoli; second branch in Koura, opposite the police station",
+  "address_ar": "شارع عزمي، جانب سنتر ناجي، طرابلس؛ فرع ثانٍ في الكورة مقابل المخفر",
+  "hours": "12pm to 11pm",
+  "hours_ar": "من ١٢ ظهراً حتى ١١ ليلاً",
+  "delivery": "Delivery available by phone",
+  "delivery_ar": "توصيل عبر الهاتف",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "belgian-chocolate-box",
+      "name": "Belgian chocolate pancake box",
+      "name_ar": "بوكس بان كيك بالشوكولا البلجيكي",
+      "type": "Mini pancakes",
+      "type_ar": "ميني بان كيك",
+      "price": 10,
+      "price_is_demo": false,
+      "text": "Mini pancakes with chocolate drizzle and a side of strawberries.",
+      "text_ar": "ميني بان كيك مع الشوكولا وعلبة فريز إلى جانبها.",
+      "photos": [
+        "photos/belgian-chocolate-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/DhP6XWwgBnW/",
+      "posted": "2026-12-22"
+    },
+    {
+      "id": "raji-mix-box",
+      "name": "Raji mix box",
+      "name_ar": "بوكس راجي ميكس",
+      "type": "Mini pancakes",
+      "type_ar": "ميني بان كيك",
+      "price": 15,
+      "price_is_demo": false,
+      "text": "A large box of mini pancakes, waffles and pineapple with mixed sauces.",
+      "text_ar": "بوكس كبير من الميني بان كيك والوافل والأناناس مع صلصات منوّعة.",
+      "photos": [
+        "photos/raji-mix-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/DeyrS0DgMRS/",
+      "posted": "2026-10-22"
+    },
+    {
+      "id": "four-cheese-crepe",
+      "name": "Four cheese crepe",
+      "name_ar": "كريب أربع أجبان",
+      "type": "Crepes",
+      "type_ar": "كريب",
+      "price": 4.5,
+      "price_is_demo": false,
+      "text": "A toasted cheese crepe with cheddar, pickles and tomatoes.",
+      "text_ar": "كريب أجبان محمّص مع تشيدر ومخلل وبندورة.",
+      "photos": [
+        "photos/four-cheese-crepe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/DfuzFH1gFmj/",
+      "posted": "2026-11-14"
+    },
+    {
+      "id": "cookie-box-for-four",
+      "name": "Cookie box for four",
+      "name_ar": "بوكس كوكيز لأربعة أشخاص",
+      "type": "Brownies and cookies",
+      "type_ar": "براوني وكوكيز",
+      "price": 10,
+      "price_is_demo": false,
+      "text": "A big cookie baked in a tin and filled with chocolate.",
+      "text_ar": "كوكيز كبيرة مخبوزة في علبة ومحشوة بالشوكولا.",
+      "photos": [
+        "photos/cookie-box-for-four-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/DdMYmtugCGA/",
+      "posted": "2026-09-12"
+    },
+    {
+      "id": "brownie-floss-box",
+      "name": "Brownie and candy floss box",
+      "name_ar": "بوكس براوني مع غزل البنات",
+      "type": "Brownies and cookies",
+      "type_ar": "براوني وكوكيز",
+      "price": 5.5,
+      "price_is_demo": false,
+      "text": "Brownie squares with different toppings around candy floss.",
+      "text_ar": "مربعات براوني بإضافات منوّعة مع غزل البنات.",
+      "photos": [
+        "photos/brownie-floss-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/Dc3m6PDA79Q/",
+      "posted": "2026-09-04"
+    },
+    {
+      "id": "cookie-floss-box",
+      "name": "Candy floss cookie box",
+      "name_ar": "بوكس كوكيز مع غزل البنات",
+      "type": "Brownies and cookies",
+      "type_ar": "براوني وكوكيز",
+      "price": 4.5,
+      "price_is_demo": false,
+      "text": "Four chocolate pieces topped with colourful candy floss.",
+      "text_ar": "أربع قطع بالشوكولا يعلوها غزل بنات ملوّن.",
+      "photos": [
+        "photos/cookie-floss-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/Dclr-UhANNb/",
+      "posted": "2026-08-28"
+    },
+    {
+      "id": "pistachio-brownie",
+      "name": "Pistachio brownie",
+      "name_ar": "براوني بالفستق",
+      "type": "Brownies and cookies",
+      "type_ar": "براوني وكوكيز",
+      "price": 1.7,
+      "price_is_demo": false,
+      "text": "Fresh brownie covered with pistachio cream and chocolate lines.",
+      "text_ar": "براوني طازج مغطّى بكريمة الفستق وخطوط الشوكولا.",
+      "photos": [
+        "photos/pistachio-brownie-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/Db8DBzXAFFK/",
+      "posted": "2026-08-12"
+    },
+    {
+      "id": "cinnamon-roll",
+      "name": "Cinnamon roll",
+      "name_ar": "سينابون",
+      "type": "Cinnamon rolls",
+      "type_ar": "سينابون",
+      "price": 2.25,
+      "price_is_demo": false,
+      "text": "Soft rolls with Lotus, pistachio or white chocolate toppings.",
+      "text_ar": "لفائف طرية بطبقة لوتس أو فستق أو شوكولا بيضاء.",
+      "photos": [
+        "photos/cinnamon-roll-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/Dd6qwqEAF83/",
+      "posted": "2026-09-30"
+    },
+    {
+      "id": "filled-donut",
+      "name": "Filled donut",
+      "name_ar": "دونات محشية",
+      "type": "Donuts and eclairs",
+      "type_ar": "دونات وإكلير",
+      "price": 1.7,
+      "price_is_demo": false,
+      "text": "Donuts with chocolate, pistachio, Oreo or Lotus toppings.",
+      "text_ar": "دونات بإضافة الشوكولا أو الفستق أو الأوريو أو اللوتس.",
+      "photos": [
+        "photos/filled-donut-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/DcLyQXoAFZV/",
+      "posted": "2026-08-18"
+    },
+    {
+      "id": "eclair",
+      "name": "Eclair",
+      "name_ar": "إكلير",
+      "type": "Donuts and eclairs",
+      "type_ar": "دونات وإكلير",
+      "price": 1.7,
+      "price_is_demo": false,
+      "text": "Long eclairs with chocolate and nut toppings.",
+      "text_ar": "إكلير طويل مغطّى بالشوكولا والمكسرات.",
+      "photos": [
+        "photos/eclair-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/DcLyQXoAFZV/",
+      "posted": "2026-08-18"
+    },
+    {
+      "id": "eclair-box",
+      "name": "Mini choux box",
+      "name_ar": "بوكس إكلير صغير",
+      "type": "Donuts and eclairs",
+      "type_ar": "دونات وإكلير",
+      "price": 3.4,
+      "price_is_demo": false,
+      "text": "Small choux pieces striped with chocolate and pistachio.",
+      "text_ar": "حبات شو صغيرة مخططة بالشوكولا والفستق.",
+      "photos": [
+        "photos/eclair-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/rajicrepe/p/DcOPGYbgFtF/",
+      "posted": "2026-08-19"
+    }
+  ],
+  "research": {
+    "followers": 20808,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The only bio link is a hosted menu (rest.thrubits.com); a Google search for the name and rajicrepe.com showed no website.",
+    "domain_idea": "rajicrepe.com",
+    "personal_line": "I enjoyed your throwback photos from the days of the first stall, before the shop and the second branch.",
+    "missing": [
+      "map link",
+      "delivery area and fee",
+      "payment",
+      "exchange policy",
+      "prices come from posts dated August to December 2026, some were offers",
+      "prices published in Lebanese pounds are converted at 89,500 per dollar"
+    ]
+  }
+}
