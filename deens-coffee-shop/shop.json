@@ -30,8 +30,8 @@
       "id": "hot-chocolate",
       "name": "Hot chocolate",
       "name_ar": "هوت شوكلت",
-      "type": "Hot chocolate",
-      "type_ar": "هوت شوكلت",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
       "price": 5,
       "price_is_demo": false,
       "text": "Hot chocolate with leaf art, served in a teal cup.",
@@ -43,11 +43,27 @@
       "posted": "2026-12-13"
     },
     {
+      "id": "carrot-cake",
+      "name": "Carrot cake",
+      "name_ar": "كيك الجزر",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 5,
+      "price_is_demo": false,
+      "text": "A slice with cream frosting and walnuts.",
+      "text_ar": "قطعة مع كريمة على الوجه وجوز.",
+      "photos": [
+        "photos/carrot-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/Db3CBnaMjzE/",
+      "posted": "2026-08-10"
+    },
+    {
       "id": "latte",
       "name": "Latte",
       "name_ar": "لاتيه",
-      "type": "Hot coffee",
-      "type_ar": "قهوة ساخنة",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
       "price": 5,
       "price_is_demo": false,
       "sizes": [
@@ -63,63 +79,31 @@
       "posted": "2026-12-21"
     },
     {
-      "id": "flat-white",
-      "name": "Flat white",
-      "name_ar": "فلات وايت",
-      "type": "Hot coffee",
-      "type_ar": "قهوة ساخنة",
-      "price": 4.4,
-      "price_is_demo": false,
-      "text": "Smooth coffee with fine leaf art.",
-      "text_ar": "قهوة ناعمة مع رسمة دقيقة.",
-      "photos": [
-        "photos/flat-white-1.jpg"
-      ],
-      "post": "https://www.instagram.com/deens.coffeeshop/p/Dee8Ic6oprH/",
-      "posted": "2026-10-14"
-    },
-    {
-      "id": "cortado",
-      "name": "Cortado",
-      "name_ar": "كورتادو",
-      "type": "Hot coffee",
-      "type_ar": "قهوة ساخنة",
-      "price": 4,
-      "price_is_demo": false,
-      "text": "A short coffee with milk in a glass.",
-      "text_ar": "قهوة قصيرة مع حليب في كأس زجاجية.",
-      "photos": [
-        "photos/cortado-1.jpg"
-      ],
-      "post": "https://www.instagram.com/deens.coffeeshop/p/DfM1THexIxu/",
-      "posted": "2026-11-01"
-    },
-    {
-      "id": "americano",
-      "name": "Americano",
-      "name_ar": "أمريكانو",
-      "type": "Hot coffee",
-      "type_ar": "قهوة ساخنة",
-      "price": 3.55,
+      "id": "deens-frappe",
+      "name": "Deen's frappe",
+      "name_ar": "فرابيه دينز",
+      "type": "Shakes and frappes",
+      "type_ar": "ميلك شيك وفرابيه",
+      "price": 5.55,
       "price_is_demo": false,
       "sizes": [
-        "8 oz",
-        "12 oz"
+        "400 ml",
+        "500 ml"
       ],
-      "text": "Black coffee in a white cup.",
-      "text_ar": "قهوة سوداء بفنجان أبيض.",
+      "text": "Chocolate frappe with whipped cream in a Deen's cup.",
+      "text_ar": "فرابيه شوكولا مع الكريمة المخفوقة بكوب دينز.",
       "photos": [
-        "photos/americano-1.jpg"
+        "photos/deens-frappe-1.jpg"
       ],
-      "post": "https://www.instagram.com/deens.coffeeshop/p/DdmfTqWxqS6/",
-      "posted": "2026-09-23"
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DWePu8jjHdF/",
+      "posted": "2026-03-29"
     },
     {
       "id": "iced-latte",
       "name": "Iced latte",
       "name_ar": "آيس لاتيه",
-      "type": "Iced coffee",
-      "type_ar": "قهوة مثلّجة",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
       "price": 4.44,
       "price_is_demo": false,
       "sizes": [
@@ -133,6 +117,130 @@
       ],
       "post": "https://www.instagram.com/deens.coffeeshop/p/DhSv584RpCg/",
       "posted": "2026-12-23"
+    },
+    {
+      "id": "oreo-milkshake",
+      "name": "Oreo milkshake",
+      "name_ar": "ميلك شيك أوريو",
+      "type": "Shakes and frappes",
+      "type_ar": "ميلك شيك وفرابيه",
+      "price": 5.22,
+      "price_is_demo": false,
+      "sizes": [
+        "400 ml",
+        "500 ml"
+      ],
+      "text": "Oreo milkshake with whipped cream and a biscuit.",
+      "text_ar": "ميلك شيك أوريو مع الكريمة المخفوقة وحبّة بسكويت.",
+      "photos": [
+        "photos/oreo-milkshake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DZnAYsHM2Bf/",
+      "posted": "2026-06-15"
+    },
+    {
+      "id": "flat-white",
+      "name": "Flat white",
+      "name_ar": "فلات وايت",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 4.4,
+      "price_is_demo": false,
+      "text": "Smooth coffee with fine leaf art.",
+      "text_ar": "قهوة ناعمة مع رسمة دقيقة.",
+      "photos": [
+        "photos/flat-white-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/Dee8Ic6oprH/",
+      "posted": "2026-10-14"
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "name_ar": "براوني",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 4.4,
+      "price_is_demo": false,
+      "text": "Chocolate brownie pieces on a plate.",
+      "text_ar": "قطع براوني بالشوكولا على صحن.",
+      "photos": [
+        "photos/brownie-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DbnjxzWjKN7/",
+      "posted": "2026-08-04"
+    },
+    {
+      "id": "iced-ube",
+      "name": "Iced ube",
+      "name_ar": "آيس أوبي",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
+      "price": 5,
+      "price_is_demo": false,
+      "sizes": [
+        "400 ml",
+        "500 ml"
+      ],
+      "text": "A purple ube drink over ice.",
+      "text_ar": "مشروب الأوبي البنفسجي مع الثلج.",
+      "photos": [
+        "photos/iced-ube-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DZIPGA1MAKy/",
+      "posted": "2026-06-03"
+    },
+    {
+      "id": "cortado",
+      "name": "Cortado",
+      "name_ar": "كورتادو",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 4,
+      "price_is_demo": false,
+      "text": "A short coffee with milk in a glass.",
+      "text_ar": "قهوة قصيرة مع حليب في كأس زجاجية.",
+      "photos": [
+        "photos/cortado-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DfM1THexIxu/",
+      "posted": "2026-11-01"
+    },
+    {
+      "id": "nutella-milkshake",
+      "name": "Nutella milkshake",
+      "name_ar": "ميلك شيك نوتيلا",
+      "type": "Shakes and frappes",
+      "type_ar": "ميلك شيك وفرابيه",
+      "price": 5.55,
+      "price_is_demo": false,
+      "sizes": [
+        "400 ml",
+        "500 ml"
+      ],
+      "text": "A thick chocolate shake with whipped cream.",
+      "text_ar": "ميلك شيك شوكولا كثيف مع الكريمة المخفوقة.",
+      "photos": [
+        "photos/nutella-milkshake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/reel/DcWex0Fsv-7/",
+      "posted": "2026-08-22"
+    },
+    {
+      "id": "muffin",
+      "name": "Muffin",
+      "name_ar": "مافن",
+      "type": "Desserts",
+      "type_ar": "حلويات",
+      "price": 4.44,
+      "price_is_demo": false,
+      "text": "Soft muffins in paper cups.",
+      "text_ar": "مافن طريّ بورق الخَبز.",
+      "photos": [
+        "photos/muffin-1.jpg"
+      ],
+      "post": "https://www.instagram.com/deens.coffeeshop/p/DbnjxzWjKN7/",
+      "posted": "2026-08-04"
     }
   ],
   "research": {
@@ -147,9 +255,10 @@
       "payment",
       "exchange policy",
       "delivery area and fee",
-      "prices are for the smaller cup on the menu PDF",
-      "some photos are cut out from posts with text",
-      "their designed posters were not used: they may be computer-made"
+      "prices are for the smaller size on the menu PDF",
+      "some photos are cut out from posts with text or people",
+      "posts Instagram labels as AI content were not used",
+      "their designed posters were not used"
     ]
   }
 }
