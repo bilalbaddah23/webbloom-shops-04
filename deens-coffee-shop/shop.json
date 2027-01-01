@@ -63,26 +63,6 @@
       "posted": "2026-12-21"
     },
     {
-      "id": "cappuccino",
-      "name": "Cappuccino",
-      "name_ar": "كابتشينو",
-      "type": "Hot coffee",
-      "type_ar": "قهوة ساخنة",
-      "price": 4.44,
-      "price_is_demo": false,
-      "sizes": [
-        "8 oz",
-        "12 oz"
-      ],
-      "text": "A cappuccino with leaf art.",
-      "text_ar": "كابتشينو مع رسمة ورقة.",
-      "photos": [
-        "photos/cappuccino-1.jpg"
-      ],
-      "post": "https://www.instagram.com/deens.coffeeshop/p/Dg4uY7NkbWv/",
-      "posted": "2026-12-13"
-    },
-    {
       "id": "flat-white",
       "name": "Flat white",
       "name_ar": "فلات وايت",
