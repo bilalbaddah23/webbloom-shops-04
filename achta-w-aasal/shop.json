@@ -1,0 +1,274 @@
+{
+  "name": "Achta w Aasal",
+  "name_ar": "قشطة وعسل",
+  "sells": "Ashta desserts, crepes, waffles and fresh juice",
+  "sells_ar": "حلويات بالقشطة وكريب ووافل وعصير طازج",
+  "look": "bold",
+  "colors": {
+    "main": "#4a2e05",
+    "background": "#fffbf0"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "All natural ashta, fruit and honey",
+  "tagline_ar": "قشطة وعسل، طبيعي ١٠٠٪",
+  "about": "Achta w Aasal serves ashta desserts, crepes, waffles and fresh juice in Kfar Roummane, Nabatieh, and after 15 years there it also opened in Saida.",
+  "about_ar": "قشطة وعسل يقدّم حلويات القشطة والكريب والوافل والعصير الطازج في كفررمان بالنبطية، وبعد ١٥ سنة هناك فتح فرعاً في صيدا أيضاً.",
+  "city": "Nabatieh and Saida",
+  "city_ar": "النبطية وصيدا",
+  "instagram": "achtawassal",
+  "whatsapp": "9613762641",
+  "phone": "+961 3 762 641",
+  "map": "https://maps.app.goo.gl/R4mTKG6uCKBGbx5b6",
+  "address": "Kfar Roummane, Nabatieh; second branch in Martyrs' Square, Saida (Solidere building)",
+  "address_ar": "كفررمان، النبطية؛ فرع ثانٍ في ساحة الشهداء بصيدا، مبنى سوليدير",
+  "delivery": "Delivery available",
+  "delivery_ar": "التوصيل متوفّر",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "nutella-crepe",
+      "name": "Nutella hazelnut crepe",
+      "name_ar": "كريب نوتيلا بالبندق",
+      "type": "Crepes",
+      "type_ar": "كريب",
+      "price": 6,
+      "price_is_demo": false,
+      "sizes": [
+        "Medium",
+        "Large"
+      ],
+      "text": "A rolled crepe covered in Nutella and hazelnuts.",
+      "text_ar": "كريب ملفوف مغطّى بالنوتيلا والبندق.",
+      "photos": [
+        "photos/nutella-crepe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DhdS3SgoKU_/",
+      "posted": "2026-12-27"
+    },
+    {
+      "id": "dubai-crepe",
+      "name": "Dubai chocolate crepe",
+      "name_ar": "كريب شوكولا دبي",
+      "type": "Crepes",
+      "type_ar": "كريب",
+      "price": 8,
+      "price_is_demo": false,
+      "text": "Crepe with pistachio, knafeh and chocolate.",
+      "text_ar": "كريب بالفستق والكنافة والشوكولا.",
+      "photos": [
+        "photos/dubai-crepe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/Dcgmvb3oU0y/",
+      "posted": "2026-08-26"
+    },
+    {
+      "id": "pistachio-crepe",
+      "name": "Pistachio crepe",
+      "name_ar": "كريب بالفستق",
+      "type": "Crepes",
+      "type_ar": "كريب",
+      "price": 7,
+      "price_is_demo": false,
+      "sizes": [
+        "Medium",
+        "Large"
+      ],
+      "text": "Crepe striped with pistachio cream and chocolate.",
+      "text_ar": "كريب مخطّط بكريمة الفستق والشوكولا.",
+      "photos": [
+        "photos/pistachio-crepe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DS5egmkDDx0/",
+      "posted": "2025-12-30"
+    },
+    {
+      "id": "roll-crepe",
+      "name": "Roll crepe with fruits",
+      "name_ar": "رول كريب مع الفواكه",
+      "type": "Crepes",
+      "type_ar": "كريب",
+      "price": 18,
+      "price_is_demo": false,
+      "text": "A long chocolate crepe roll with strawberries and pineapple.",
+      "text_ar": "رول كريب طويل بالشوكولا مع الفريز والأناناس.",
+      "photos": [
+        "photos/roll-crepe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/Dai2-qnNeWE/",
+      "posted": "2026-07-08"
+    },
+    {
+      "id": "stick-waffle",
+      "name": "Stick waffle",
+      "name_ar": "وافل ستيك",
+      "type": "Waffles and pancakes",
+      "type_ar": "وافل وبان كيك",
+      "price": 6,
+      "price_is_demo": false,
+      "sizes": [
+        "Medium",
+        "Large"
+      ],
+      "text": "Waffle sticks with chocolate, biscuit and fruit.",
+      "text_ar": "أصابع وافل مع الشوكولا والبسكويت والفواكه.",
+      "photos": [
+        "photos/stick-waffle-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DVLwg4YjGji/",
+      "posted": "2026-02-25"
+    },
+    {
+      "id": "pancakes",
+      "name": "Pancakes",
+      "name_ar": "بان كيك",
+      "type": "Waffles and pancakes",
+      "type_ar": "وافل وبان كيك",
+      "price": 10,
+      "price_is_demo": false,
+      "text": "Three large pancakes with fruit and your choice of topping.",
+      "text_ar": "ثلاث حبات بان كيك كبيرة مع الفواكه والصوص الذي تختاره.",
+      "photos": [
+        "photos/pancakes-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DcJUHBQIkSQ/",
+      "posted": "2026-08-17"
+    },
+    {
+      "id": "sweet-platter",
+      "name": "Sweet sharing platter",
+      "name_ar": "صينية حلو للمشاركة",
+      "type": "Waffles and pancakes",
+      "type_ar": "وافل وبان كيك",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "Crepes, chocolate and fruit served on trays for the table.",
+      "text_ar": "كريب وشوكولا وفواكه على صوانٍ للمشاركة.",
+      "photos": [
+        "photos/sweet-platter-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/Db50qznonmv/",
+      "posted": "2026-08-11"
+    },
+    {
+      "id": "ashta-honey-plate",
+      "name": "Ashta and honey plate",
+      "name_ar": "صحن قشطة وعسل",
+      "type": "Ashta and fruit",
+      "type_ar": "قشطة وفواكه",
+      "price": 8,
+      "price_is_demo": false,
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "text": "Ashta with fruit, nuts and honey poured over.",
+      "text_ar": "قشطة مع الفواكه والمكسرات والعسل.",
+      "photos": [
+        "photos/ashta-honey-plate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DcVd1VLIMer/",
+      "posted": "2026-08-22"
+    },
+    {
+      "id": "avocado-fruit-bowl",
+      "name": "Avocado and fruit bowl",
+      "name_ar": "جاط أفوكا مع فواكه",
+      "type": "Ashta and fruit",
+      "type_ar": "قشطة وفواكه",
+      "price": 12,
+      "price_is_demo": false,
+      "text": "Avocado cream topped with fruit and nuts.",
+      "text_ar": "كريمة الأفوكا مع الفواكه والمكسرات.",
+      "photos": [
+        "photos/avocado-fruit-bowl-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DdWa7RHI-Kb/",
+      "posted": "2026-09-16"
+    },
+    {
+      "id": "fruit-plate",
+      "name": "Fruit plate",
+      "name_ar": "صحن فواكه",
+      "type": "Ashta and fruit",
+      "type_ar": "قشطة وفواكه",
+      "price": 6,
+      "price_is_demo": false,
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "text": "Fresh fruit with ashta and nuts.",
+      "text_ar": "فواكه طازجة مع القشطة والمكسرات.",
+      "photos": [
+        "photos/fruit-plate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DhX4XxfI-l3/",
+      "posted": "2026-12-26"
+    },
+    {
+      "id": "avocado-cup",
+      "name": "Avocado with ashta",
+      "name_ar": "أفوكا وقشطة",
+      "type": "Juice cups",
+      "type_ar": "أكواب العصير",
+      "price": 7,
+      "price_is_demo": false,
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "text": "A thick avocado cup topped with fruit and nuts.",
+      "text_ar": "كوب أفوكا كثيف مع الفواكه والمكسرات.",
+      "photos": [
+        "photos/avocado-cup-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DgkpwbUIc1x/",
+      "posted": "2026-12-05"
+    },
+    {
+      "id": "fruit-cocktail",
+      "name": "Fruit cocktail",
+      "name_ar": "كوكتيل شقف",
+      "type": "Juice cups",
+      "type_ar": "أكواب العصير",
+      "price": 7,
+      "price_is_demo": false,
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "text": "Fruit juice cup topped with fruit pieces.",
+      "text_ar": "كوب عصير مع قطع الفواكه.",
+      "photos": [
+        "photos/fruit-cocktail-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DVHIbQKDGzo/",
+      "posted": "2026-02-23"
+    }
+  ],
+  "research": {
+    "followers": 7707,
+    "last_post": "2026-12-27",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links to a hosted menu (menu.omegasoftware.ca/achtawasal), WhatsApp and a map; no website of their own was seen.",
+    "domain_idea": "achtawassal.com",
+    "personal_line": "Congratulations on taking your ashta from Nabatieh to a new branch in Saida.",
+    "missing": [
+      "opening hours",
+      "payment",
+      "exchange policy",
+      "delivery areas and fee",
+      "Saida branch number is 71 536 554",
+      "prices are for the first (smallest) size on their online menu",
+      "the sharing platter price is an estimate",
+      "the profile picture is a Christmas version of the logo",
+      "their designed posters were not used: they may be computer-made",
+      "some photos are cut from video covers"
+    ]
+  }
+}
