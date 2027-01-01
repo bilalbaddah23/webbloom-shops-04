@@ -8,7 +8,6 @@
     "main": "#4a2e05",
     "background": "#fffbf0"
   },
-  "logo": "photos/logo.jpg",
   "hero": "photos/hero.jpg",
   "tagline": "All natural ashta, fruit and honey",
   "tagline_ar": "قشطة وعسل، طبيعي ١٠٠٪",
@@ -99,58 +98,6 @@
       "posted": "2026-07-08"
     },
     {
-      "id": "stick-waffle",
-      "name": "Stick waffle",
-      "name_ar": "وافل ستيك",
-      "type": "Waffles and pancakes",
-      "type_ar": "وافل وبان كيك",
-      "price": 6,
-      "price_is_demo": false,
-      "sizes": [
-        "Medium",
-        "Large"
-      ],
-      "text": "Waffle sticks with chocolate, biscuit and fruit.",
-      "text_ar": "أصابع وافل مع الشوكولا والبسكويت والفواكه.",
-      "photos": [
-        "photos/stick-waffle-1.jpg"
-      ],
-      "post": "https://www.instagram.com/achtawassal/reel/DVLwg4YjGji/",
-      "posted": "2026-02-25"
-    },
-    {
-      "id": "pancakes",
-      "name": "Pancakes",
-      "name_ar": "بان كيك",
-      "type": "Waffles and pancakes",
-      "type_ar": "وافل وبان كيك",
-      "price": 10,
-      "price_is_demo": false,
-      "text": "Three large pancakes with fruit and your choice of topping.",
-      "text_ar": "ثلاث حبات بان كيك كبيرة مع الفواكه والصوص الذي تختاره.",
-      "photos": [
-        "photos/pancakes-1.jpg"
-      ],
-      "post": "https://www.instagram.com/achtawassal/reel/DcJUHBQIkSQ/",
-      "posted": "2026-08-17"
-    },
-    {
-      "id": "sweet-platter",
-      "name": "Sweet sharing platter",
-      "name_ar": "صينية حلو للمشاركة",
-      "type": "Waffles and pancakes",
-      "type_ar": "وافل وبان كيك",
-      "price": 25,
-      "price_is_demo": true,
-      "text": "Crepes, chocolate and fruit served on trays for the table.",
-      "text_ar": "كريب وشوكولا وفواكه على صوانٍ للمشاركة.",
-      "photos": [
-        "photos/sweet-platter-1.jpg"
-      ],
-      "post": "https://www.instagram.com/achtawassal/reel/Db50qznonmv/",
-      "posted": "2026-08-11"
-    },
-    {
       "id": "ashta-honey-plate",
       "name": "Ashta and honey plate",
       "name_ar": "صحن قشطة وعسل",
@@ -188,6 +135,27 @@
       "posted": "2026-09-16"
     },
     {
+      "id": "avocado-cup",
+      "name": "Avocado with ashta",
+      "name_ar": "أفوكا وقشطة",
+      "type": "Juice cups",
+      "type_ar": "أكواب العصير",
+      "price": 7,
+      "price_is_demo": false,
+      "sizes": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "text": "A thick avocado cup topped with fruit and nuts.",
+      "text_ar": "كوب أفوكا كثيف مع الفواكه والمكسرات.",
+      "photos": [
+        "photos/avocado-cup-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DgkpwbUIc1x/",
+      "posted": "2026-12-05"
+    },
+    {
       "id": "fruit-plate",
       "name": "Fruit plate",
       "name_ar": "صحن فواكه",
@@ -209,25 +177,56 @@
       "posted": "2026-12-26"
     },
     {
-      "id": "avocado-cup",
-      "name": "Avocado with ashta",
-      "name_ar": "أفوكا وقشطة",
-      "type": "Juice cups",
-      "type_ar": "أكواب العصير",
-      "price": 7,
+      "id": "sweet-platter",
+      "name": "Sweet sharing platter",
+      "name_ar": "صينية حلو للمشاركة",
+      "type": "Waffles and pancakes",
+      "type_ar": "وافل وبان كيك",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "Crepes, chocolate and fruit served on trays for the table.",
+      "text_ar": "كريب وشوكولا وفواكه على صوانٍ للمشاركة.",
+      "photos": [
+        "photos/sweet-platter-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/Db50qznonmv/",
+      "posted": "2026-08-11"
+    },
+    {
+      "id": "pancakes",
+      "name": "Pancakes",
+      "name_ar": "بان كيك",
+      "type": "Waffles and pancakes",
+      "type_ar": "وافل وبان كيك",
+      "price": 10,
+      "price_is_demo": false,
+      "text": "Three large pancakes with fruit and your choice of topping.",
+      "text_ar": "ثلاث حبات بان كيك كبيرة مع الفواكه والصوص الذي تختاره.",
+      "photos": [
+        "photos/pancakes-1.jpg"
+      ],
+      "post": "https://www.instagram.com/achtawassal/reel/DcJUHBQIkSQ/",
+      "posted": "2026-08-17"
+    },
+    {
+      "id": "stick-waffle",
+      "name": "Stick waffle",
+      "name_ar": "وافل ستيك",
+      "type": "Waffles and pancakes",
+      "type_ar": "وافل وبان كيك",
+      "price": 6,
       "price_is_demo": false,
       "sizes": [
-        "Small",
         "Medium",
         "Large"
       ],
-      "text": "A thick avocado cup topped with fruit and nuts.",
-      "text_ar": "كوب أفوكا كثيف مع الفواكه والمكسرات.",
+      "text": "Waffle sticks with chocolate, biscuit and fruit.",
+      "text_ar": "أصابع وافل مع الشوكولا والبسكويت والفواكه.",
       "photos": [
-        "photos/avocado-cup-1.jpg"
+        "photos/stick-waffle-1.jpg"
       ],
-      "post": "https://www.instagram.com/achtawassal/reel/DgkpwbUIc1x/",
-      "posted": "2026-12-05"
+      "post": "https://www.instagram.com/achtawassal/reel/DVLwg4YjGji/",
+      "posted": "2026-02-25"
     },
     {
       "id": "fruit-cocktail",
